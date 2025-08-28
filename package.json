@@ -1,0 +1,28 @@
+{
+  "name": "custom-design-sdk",
+  "version": "0.1.0",
+  "description": "A JavaScript/TypeScript SDK for building canvas-based graphic design applications similar to Polotno Studio",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "keywords": [
+    "design-sdk",
+    "canvas",
+    "konva",
+    "react",
+    "typescript",
+    "graphic-design",
+    "editor",
+    "presentation",
+    "ai-powered"
+  ],
+  "author": "stevenfitz008",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/stevenfitz008/custom-design-sdk.git"
+  },
+  "bugs": {
+    "url": "https://github.com/stevenfitz008/custom-design-sdk/issues"
+  },
+  "homepage": "https://github.com/stevenfitz008/custom-design-sdk#readme"
+}
